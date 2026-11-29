@@ -1,0 +1,1 @@
+# 中一游戏中心 · 发布仓库\n\n本仓库仅用于存放安装包与更新清单（latest.json）。\n\n- 下载页：https://github.com/devilangeler/zhongyi-game-center-releases/releases/latest\n- 更新清单：https://github.com/devilangeler/zhongyi-game-center-releases/releases/latest/download/latest.json\n
